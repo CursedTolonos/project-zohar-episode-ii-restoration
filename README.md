@@ -10,7 +10,7 @@ Brings back the Japanese version of the scenes and labels that were changed for 
 
 Tested on Windows with Project Zohar 0.1.5 and Field Minimap. I haven't tested a full playthrough.
 
-**Mac users:** I don't have a Mac to test this on. If you try it, please [let me know how it went](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/issues) and include your macOS version and chip.
+**Mac users:** The builder window opens on macOS 15 with both Apple Silicon and Intel, but I don't have a Mac to build the mod or play it on. If you try it, please [let me know how it went](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/issues) and include your macOS version and chip.
 
 [Setup instructions](#choose-your-builder) · [Release history](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases) · [Report a problem](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/issues)
 
@@ -61,7 +61,7 @@ I built a verified mod with it on Ubuntu 24.04 under WSL with Project Zohar 0.1.
 
 ### macOS 15 or newer (Apple Silicon and Intel) — untested
 
-**I don't have a Mac to test this on.** If you give it a try, please let me know your macOS version, which chip you have and whether it worked. If it stops, tell me where you got stuck.
+**I don't have a Mac to test this on.** I only know that the window opens on macOS 15, checked on GitHub's Apple Silicon and Intel machines. If you give it a try, please let me know your macOS version, which chip you have and whether it worked. If it stops, tell me where you got stuck.
 
 1. Install the regular universal [Python 3.14 installer for macOS](https://www.python.org/downloads/macos/) with Tk included.
 2. Download [the Mac builder](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.0.0/Episode-II-Builder-macOS-untested.zip) and extract the whole ZIP. Keep the files together.
@@ -94,7 +94,7 @@ py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m PyInstaller --clean Episode-II-Builder.spec
 ```
 
-The executable is written to `dist`. The builder verifies the files needed for your selection in each game copy against SHA-256 checksums. It also checks that every copied picture and the audio are intact, then runs `zmod check` before saving your mod.
+The executable is written to `dist`. The release downloads are built from this source by [GitHub Actions](.github/workflows/release.yml). The builder verifies the files needed for your selection in each game copy against SHA-256 checksums. It also checks that every copied picture and the audio are intact, then runs `zmod check` before saving your mod.
 
 For a command-line build, use `python build.py --help`. Omit individual parts with `--skip-pistol`, `--skip-labels` or `--skip-duel`. Keep at least one part selected. Use `--original-audio` for the untouched US audio in the pistol scene.
 

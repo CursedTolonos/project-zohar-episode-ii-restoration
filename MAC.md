@@ -2,7 +2,7 @@
 
 Mod and builder by [CursedTolonos](https://github.com/CursedTolonos).
 
-**Untested on macOS.** I don’t have a Mac to try it on. If you give it a go, please tell me your macOS version, Mac chip and how far you got. Please leave game files out of bug reports.
+**Building the mod is untested on macOS.** The window opens on macOS 15 (Apple Silicon and Intel), but I don’t have a Mac to try the rest on. If you give it a go, please tell me your macOS version, Mac chip and how far you got. Please leave game files out of bug reports.
 
 1. Install Python 3.14 from https://www.python.org/downloads/macos/ with Tk included. Use the regular universal installer.
 2. Extract the entire ZIP. Double-click Start.command. The first launch downloads the Python packages into your user Library. Keep the extracted folder together.
