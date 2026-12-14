@@ -1,0 +1,66 @@
+{
+ "matumoto/Item001.pxy": {
+  "jp": "8f30a7d5aa28bf6ba98971d4b6744a57e62eb77c5a5f33cd14c7cb67e0ca7ffb",
+  "us": "d9a6426522dc79192761e3a06e6bf78cdd03e73950237bd7288b78c4da24ebb7"
+ },
+ "matumoto/Item001.txy": {
+  "jp": "b058d55e11c6c98f2d70e6355b00335384cd41ee3010571fc200ac66ee653309",
+  "us": "85e8df491a99da3c4ec5a85ac18a67cc639cddf85f5d6a5bf808d209273e57ba"
+ },
+ "model/char/citizen/robo00.pxy": {
+  "jp": "b873a883e29a22514dd6d0f714865b1937e34c749e65d107609e490f195cb2af",
+  "us": "61c946a217dca22fe5ed4071816a3856e2b9602d6d3da793185aa35fb222158d"
+ },
+ "model/char/citizen/robo00.txy": {
+  "jp": "74ae7ce54ecbcb61d30ff3fbce9130ea1b432e15d411b1901df2c7a2d73e2ea9",
+  "us": "af83f571925e735380043448672cd505b781d5ed2b780e2912c02f0cca36da81"
+ },
+ "model/char/citizen/robo01.pxy": {
+  "jp": "c65b85048555561e056bc8132d74a858523eb36b4041dccedad45ce5b0b69906",
+  "us": "8f3351b27753231054ad909a5ab97ca298c94bc740329df94466351665c710f0"
+ },
+ "model/char/citizen/robo01.txy": {
+  "jp": "bf49b9d1d45509a74f00d5378c9eb22ce48c52ebe4f72c8032a99ad596a7fcb3",
+  "us": "cd6c5decdfcf54e15a3cd4c2ab523966e7838c56dd7e61b9b0c85f5db0e9fe47"
+ },
+ "model/char/citizen/robo02.pxy": {
+  "jp": "9cc989b6ed99e953d3cd869ff9433acea415bffc3654dfb4ba4622068b3614a8",
+  "us": "c8eef13220f3fad3f5a2092bdffa88b67c04c7fcb47914c7a39fcdd3fa495bee"
+ },
+ "model/char/citizen/robo02.txy": {
+  "jp": "e857ac3a6c39b00a421050669f375c403fd8e16e74f022b280d001de4b1eceb3",
+  "us": "58b71225419ac2ed1c3252c930252e514f3b0e7250a514451e01905a76aa5b8f"
+ },
+ "model/map/E2_MIL07.txy": {
+  "jp": "ce01e3fa03f7a9ad96667d91fe8ad64164d0ddd511aa99284267e836842478bd",
+  "us": "894539a72697fe4e5f2dbec720410d629899a43e5e30b0724082ef5c27fa111a"
+ },
+ "model/map/E2_RAV13.pxy": {
+  "jp": "778915eaf44ff4801da6c1593a79ee7c10ae2677022ff742ba9921018bdbec37",
+  "us": "6b5466cba9db2bf4ae1b15666bb1c88c3571c1c74998fee0717df23267b04707"
+ },
+ "model/map/E2_RAV13.txy": {
+  "jp": "baa5301e41af7702040eadfb4652a652fbf22b4ae59f298ee3814b6bbaaed451",
+  "us": "33158e01c5447c5047fe02eb3fd712893eaa15dfc6c1d5293478b22f6e78d9b4"
+ },
+ "movie/s031800.sfd": {
+  "jp": "85e6665a4e1c35aff2d81712fd207e7062ba8ccbcb118c6146d2bbc8096ff5fc",
+  "us": "495296621c1eded48d8a6ba4df46423085a8939604a77358cf9337530fdde860"
+ },
+ "movie/s080810.sfd": {
+  "jp": "b5de24204fcc78e3c733d3636b6f97e2100d41f592ebaaa583ec95d0c7687d70",
+  "us": "e62e0dc1b50d8c150add9d8cea0ac2c0cc1ca3d56084278bd8e3c1ea380b1847"
+ },
+ "movie/s080830.sfd": {
+  "jp": "70e5cd28de5816180b210407e3ffa8011a9653489dc89f349ca18bdb9f856c06",
+  "us": "4d5d5ff5cfe2fc34a40d5ad69f90cf1cd2334c2a5dbf872496560ad3efc0de78"
+ },
+ "yamamoto/map/RAV_B05.pxy": {
+  "jp": "b34afb28056b18fa274c773874fab375d56f3512f77ef3caa480a5218036418d",
+  "us": "a1a0f0c6e179506a7c8da2fe93ef6d97d6a7bfedc97066b7d95fddeb2bec94ae"
+ },
+ "yamamoto/map/RAV_B05.txy": {
+  "jp": "9f82de656617cb08598094e9fa29b4275a0695314de7f2b6d75428e667203118",
+  "us": "c164b2d0237b87c29b6a700662030c680edbdaa6ab0d3c64cf65ed80ee717f9b"
+ }
+}
