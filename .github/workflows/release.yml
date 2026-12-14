@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.14" }
-      - run: python -m pip install --only-binary=:all: -r requirements.txt pyinstaller==6.22.3
+      - run: 'python -m pip install --only-binary=:all: -r requirements.txt pyinstaller==6.22.3'
       - run: python -m PyInstaller --clean Episode-II-Builder.spec
       - name: Open the window
         shell: pwsh
@@ -35,7 +35,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.14" }
       - run: sudo apt-get update && sudo apt-get install -y tk8.6 xvfb
-      - run: python -m pip install --only-binary=:all: -r requirements.txt pyinstaller==6.22.3
+      - run: 'python -m pip install --only-binary=:all: -r requirements.txt pyinstaller==6.22.3'
       - run: python -m PyInstaller --clean Episode-II-Builder.spec
       - name: Open the window
         run: xvfb-run -a dist/Episode-II-Builder --smoke-test
