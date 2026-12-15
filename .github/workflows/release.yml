@@ -44,7 +44,7 @@ jobs:
           cp LINUX.md dist/
           tar czf Episode-II-Builder-Linux-x86_64.tar.gz --owner=0 --group=0 -C dist LINUX.md Episode-II-Builder
           mkdir -p mac/Episode-II-Builder
-          cp -p Start.command MAC.md build.py gui.py scene.py checks.json mod.toml requirements.txt mac/Episode-II-Builder/
+          cp -p Start.command MAC.md build.py gui.py scene.py title.py restored-mark.png checks.json mod.toml requirements.txt mac/Episode-II-Builder/
           (cd mac && zip -rX ../Episode-II-Builder-macOS-untested.zip Episode-II-Builder)
       - uses: actions/upload-artifact@v4
         with:

@@ -2,9 +2,9 @@
 
 Mod and builder by [CursedTolonos](https://github.com/CursedTolonos) for [Project Zohar](https://github.com/OpokXeno/project-zohar).
 
-## Download v1.0.0
+## Download v1.1.0
 
-[![Download Episode-II-Builder.exe](https://img.shields.io/badge/Windows-64--bit-1264A3?style=for-the-badge)](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.0.0/Episode-II-Builder.exe) [![Download Episode-II-Builder-Linux-x86_64.tar.gz](https://img.shields.io/badge/Linux-x86__64-23785B?style=for-the-badge)](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.0.0/Episode-II-Builder-Linux-x86_64.tar.gz) [![Download Episode-II-Builder-macOS-untested.zip](https://img.shields.io/badge/macOS%2015%2B-Untested-925200?style=for-the-badge)](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.0.0/Episode-II-Builder-macOS-untested.zip)
+[![Download Episode-II-Builder.exe](https://img.shields.io/badge/Windows-64--bit-1264A3?style=for-the-badge)](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.1.0/Episode-II-Builder.exe) [![Download Episode-II-Builder-Linux-x86_64.tar.gz](https://img.shields.io/badge/Linux-x86__64-23785B?style=for-the-badge)](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.1.0/Episode-II-Builder-Linux-x86_64.tar.gz) [![Download Episode-II-Builder-macOS-untested.zip](https://img.shields.io/badge/macOS%2015%2B-Untested-925200?style=for-the-badge)](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.1.0/Episode-II-Builder-macOS-untested.zip)
 
 Brings back the Japanese version of the scenes and labels that were changed for the US release of Episode II. **English voices and subtitles stay enabled.**
 
@@ -25,6 +25,8 @@ Choose any combination of these three parts.
 - **Jin and Margulis duel.** Both duel movies and the room itself show the original wall sign, which had its company logo removed for the US.
 
 The Japanese video is copied without re-encoding, so there is no quality loss. The game draws its own English subtitles on top.
+
+The builder also adds an optional **Restored mark**: a small "RESTORED" beside EPISODE II on the title screen of both discs, in the same lettering as EPISODE, so you can see at a glance that the mod is on. Nothing else on the title screen changes. Clear it if another mod changes the title screen, such as a translation.
 
 ## What stays the same
 
@@ -47,15 +49,15 @@ If you already play Episode II in Project Zohar, your US game is already convert
 
 ## Choose your builder
 
-All three downloads below build the same v1.0.0 restoration.
+All three downloads below build the same v1.1.0 restoration.
 
 ### Windows 64-bit
 
-Download [Episode-II-Builder.exe](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.0.0/Episode-II-Builder.exe) and open it. Python is included.
+Download [Episode-II-Builder.exe](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.1.0/Episode-II-Builder.exe) and open it. Python is included.
 
 ### Linux x86_64
 
-Download [the Linux builder](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.0.0/Episode-II-Builder-Linux-x86_64.tar.gz) and extract it. Open a terminal in the extracted folder and run `./Episode-II-Builder`. If you get a permission error, run `chmod +x Episode-II-Builder` first.
+Download [the Linux builder](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.1.0/Episode-II-Builder-Linux-x86_64.tar.gz) and extract it. Open a terminal in the extracted folder and run `./Episode-II-Builder`. If you get a permission error, run `chmod +x Episode-II-Builder` first.
 
 I built a verified mod with it on Ubuntu 24.04 under WSL with Project Zohar 0.1.5. You'll need a graphical desktop with X11 or XWayland. Python is included.
 
@@ -64,7 +66,7 @@ I built a verified mod with it on Ubuntu 24.04 under WSL with Project Zohar 0.1.
 **I don't have a Mac to test this on.** I only know that the window opens on macOS 15, checked on GitHub's Apple Silicon and Intel machines. If you give it a try, please let me know your macOS version, which chip you have and whether it worked. If it stops, tell me where you got stuck.
 
 1. Install the regular universal [Python 3.14 installer for macOS](https://www.python.org/downloads/macos/) with Tk included.
-2. Download [the Mac builder](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.0.0/Episode-II-Builder-macOS-untested.zip) and extract the whole ZIP. Keep the files together.
+2. Download [the Mac builder](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/download/v1.1.0/Episode-II-Builder-macOS-untested.zip) and extract the whole ZIP. Keep the files together.
 3. Double-click `Start.command`. The first launch needs an internet connection to install the Python packages in your user Library. The builder window will open once setup finishes.
 
 ## Build and install
@@ -72,7 +74,7 @@ I built a verified mod with it on Ubuntu 24.04 under WSL with Project Zohar 0.1.
 1. Open the builder for your system as described above.
 2. Select the Project Zohar folder containing `zconv` and `zmod` (`zconv.exe` and `zmod.exe` on Windows). On Mac, if the tools are inside the app, select the folder containing the app.
 3. Select your US game and your Japanese game. Click **2 ISOs** and pick both discs together, or click **Folder** for a converted copy. If the builder found your installed US game, check the path.
-4. Choose a new output file, such as `episode2-restoration.zpk`. Choose any combination of **Albedo's pistol scene**, **Original labels** and **Jin and Margulis duel**. Clear **Japanese sound effects in the pistol scene** for untouched US audio.
+4. Choose a new output file, such as `episode2-restoration.zpk`. Choose any combination of **Albedo's pistol scene**, **Original labels** and **Jin and Margulis duel**. Clear **Japanese sound effects in the pistol scene** for untouched US audio, and **Restored mark** to leave the title screen as it is.
 5. Click **Build mod**. Once verification finishes, click **Open output folder**.
 6. Close the game. Copy the generated `.zpk` into your Project Zohar user folder under `mods/x2`. Enable **Episode II - Japanese Scenes Restoration** in the mod list and start the US game. Keep only one version active.
 
@@ -80,7 +82,7 @@ Disable the mod to go back to the US presentation. If you rebuild, move the prev
 
 Please share the builder link and keep the generated mod private. If something looks or sounds off, let me know which scene you were in, your Project Zohar version and whether you enabled the Japanese sound effects. Please leave game files out of bug reports.
 
-[Release notes and SHA-256 checksums](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/tag/v1.0.0)
+[Release notes and SHA-256 checksums](https://github.com/CursedTolonos/project-zohar-episode-ii-restoration/releases/tag/v1.1.0)
 
 ## Optional source build
 
@@ -96,7 +98,7 @@ py -3.14 -m venv .venv
 
 The executable is written to `dist`. The release downloads are built from this source by [GitHub Actions](.github/workflows/release.yml). The builder verifies the files needed for your selection in each game copy against SHA-256 checksums. It also checks that every copied picture and the audio are intact, then runs `zmod check` before saving your mod.
 
-For a command-line build, use `python build.py --help`. Omit individual parts with `--skip-pistol`, `--skip-labels` or `--skip-duel`. Keep at least one part selected. Use `--original-audio` for the untouched US audio in the pistol scene.
+For a command-line build, use `python build.py --help`. Omit individual parts with `--skip-pistol`, `--skip-labels` or `--skip-duel`. Keep at least one part selected. Use `--original-audio` for the untouched US audio in the pistol scene and `--no-title-mark` to leave the title screen as it is.
 
 ## Follow updates
 

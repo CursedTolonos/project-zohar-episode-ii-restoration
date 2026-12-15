@@ -9,6 +9,7 @@ import subprocess
 import sys
 import tempfile
 import scene
+import title as title_mark
 
 here = Path(__file__).resolve().parent
 suffix = ".exe" if os.name == "nt" else ""
@@ -82,6 +83,7 @@ def build(argv=None, report=lambda message, fraction=None: None):
     parser.add_argument("--jp", required=True, nargs="+", help="the two Japanese disc images, or the folder of the converted game")
     parser.add_argument("--output", default="episode2-restoration.zpk")
     parser.add_argument("--original-audio", action="store_true", help="keep the US sound of the pistol scene")
+    parser.add_argument("--no-title-mark", action="store_true", help="leave the title screen as it is")
     for name in PARTS:
         parser.add_argument("--skip-" + name, action="store_true", help="leave out: " + PARTS[name][0])
     parser.add_argument("--write-checks", action="store_true", help=argparse.SUPPRESS)
@@ -158,7 +160,8 @@ def build(argv=None, report=lambda message, fraction=None: None):
         tree = root / "mod"
         tree.mkdir()
         (tree / "mod.toml").write_text((here / "mod.toml").read_text(encoding="utf8").replace(
-            "@PARTS@", "Restores " + ", ".join(PARTS[p][0] for p in parts)), encoding="utf8")
+            "@PARTS@", "Restores " + ", ".join(PARTS[p][0] for p in parts) +
+            ("" if args.no_title_mark else ". The title screen shows a Restored mark beside EPISODE II")), encoding="utf8")
         for part in parts:
             title, movies, files, pictures = PARTS[part]
             report("Restoring " + title, done / total)
@@ -188,6 +191,12 @@ def build(argv=None, report=lambda message, fraction=None: None):
                 scene.assemble(jp, audio, tree / "movies" / key / "movie.mkv", frames)
                 done += 1
                 report("Restoring " + title, done / total)
+        if not args.no_title_mark:
+            report("Marking the title screen")
+            for key in title_mark.KEYS:
+                dest = tree / "files" / key
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(title_mark.marked(entry("us", key).read_bytes()))
         report("Packing and checking the mod")
         result = root / "episode2-restoration.zpk"
         run(mod, "pack", tree, result, "--game", "x2")

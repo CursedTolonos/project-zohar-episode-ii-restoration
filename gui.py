@@ -31,7 +31,7 @@ def main():
         return w
     header=tk.Frame(root,bg=bg)
     header.grid(sticky="ew",padx=30,pady=(22,4))
-    tk.Label(header,text="PROJECT ZOHAR   /   EPISODE II     v1.0.0",font=(family,10,"bold"),fg=mint,bg=bg).pack(side="left")
+    tk.Label(header,text="PROJECT ZOHAR   /   EPISODE II     v1.1.0",font=(family,10,"bold"),fg=mint,bg=bg).pack(side="left")
     credit=tk.Label(header,text="Created by CursedTolonos",font=(family,10,"bold underline"),
                     fg=mint,bg=bg,cursor="hand2",takefocus=True,highlightcolor=mint,highlightbackground=bg,highlightthickness=1)
     credit.pack(side="right",padx=(14,0))
@@ -83,7 +83,9 @@ def main():
         parts[name],widget=toggle(options,title)
         widget.pack(side="left",padx=(0,12))
     effects,cb=toggle(root,"Japanese sound effects in the pistol scene   ·   clear for untouched US audio")
-    cb.grid(sticky="w",padx=26,pady=(0,5))
+    cb.grid(sticky="w",padx=26,pady=(0,0))
+    titlemark,tb=toggle(root,"Restored mark on the title screen   ·   clear if another mod changes the title")
+    tb.grid(sticky="w",padx=26,pady=(0,5))
     def sync_audio(*_):
         cb.config(state="normal" if parts["pistol"].get() else "disabled")
     parts["pistol"].trace_add("write",sync_audio)
@@ -140,6 +142,7 @@ def main():
             messagebox.showwarning("Nothing selected","Select at least one restoration option.");return
         args.extend("--skip-"+name for name,value in parts.items() if not value.get())
         if not effects.get():args.append("--original-audio")
+        if not titlemark.get():args.append("--no-title-mark")
         busy=True;show.pack_forget()
         bar.configure(mode="indeterminate",maximum=100,value=0)
         bar.start(12);status.config(text="Checking your selections…",fg=muted)
